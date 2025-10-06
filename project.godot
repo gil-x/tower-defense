@@ -1,0 +1,35 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Starter"
+run/main_scene="uid://diq4y2hosd833"
+config/features=PackedStringArray("4.4", "Forward Plus")
+config/icon="res://icon.svg"
+
+[audio]
+
+buses/default_bus_layout="res://src/global/default_bus_layout.tres"
+
+[autoload]
+
+Debug="*res://src/global/debug.gd"
+Vars="*res://src/global/vars.gd"
+AudioPlayer="*res://src/global/audio_player.tscn"
+Game="*res://src/global/game.gd"
+Pause="*res://src/global/pause.tscn"
+
+[file_customization]
+
+folder_colors={
+"res://assets/": "pink",
+"res://src/": "green"
+}
